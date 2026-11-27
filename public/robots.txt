@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sri-ramalingeshwara-services.netlify.app/sitemap.xml
