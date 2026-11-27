@@ -19,7 +19,7 @@ export const BUSINESS_INFO = {
     'https://www.google.com/maps/search/?api=1&query=Ravindra+Nagar+Colony,+Nagaram,+Hyderabad,+Telangana+500083',
   mapsEmbedUrl:
     'https://maps.google.com/maps?q=Ravindra%20Nagar%20Colony,%20Nagaram,%20Hyderabad,%20Telangana%20500083&t=&z=15&ie=UTF8&iwloc=&output=embed',
-  siteUrl: 'https://sri-ramalingeshwara-services.netlify.app',
+  siteUrl: 'https://srplumbingelectric.in',
 } as const;
 
 export function buildWhatsAppUrl(message: string): string {
