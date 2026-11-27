@@ -35,7 +35,7 @@ export const Navbar: React.FC = () => {
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-2 text-blue-100">
             <MapPin className="w-3.5 h-3.5 text-[#F36B21]" />
-            <span>Ravindra Nagar Colony, Nagaram, Hyderabad, Telangana - 500083</span>
+            <span>H.No. 10-130, Road No. 4, Ravindra Nagar Colony, Nagaram, Hyderabad - 500083</span>
           </div>
           <div className="flex items-center gap-4 text-blue-100">
             <span>Contact: <strong className="text-white">{BUSINESS_INFO.contactPerson}</strong></span>

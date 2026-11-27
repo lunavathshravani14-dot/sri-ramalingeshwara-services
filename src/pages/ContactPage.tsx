@@ -8,6 +8,7 @@ import {
   Send,
   CheckCircle2,
   AlertCircle,
+  Clock,
 } from 'lucide-react';
 import { BUSINESS_INFO, buildWhatsAppUrl } from '../data/business';
 import { SEOHead } from '../components/SEOHead';
@@ -153,6 +154,23 @@ export const ContactPage: React.FC = () => {
                           </span>
                         ))}
                       </address>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3.5">
+                    <div className="w-10 h-10 rounded-xl bg-[#F5F7FA] text-[#F36B21] flex items-center justify-center shrink-0">
+                      <Clock className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <p className="text-xs font-semibold text-slate-500 uppercase">
+                        Business Hours
+                      </p>
+                      <p className="font-bold text-[#071D62] text-sm">
+                        {BUSINESS_INFO.hoursDisplay}
+                      </p>
+                      <p className="text-xs text-slate-500 mt-0.5">
+                        {BUSINESS_INFO.lunchBreak}
+                      </p>
                     </div>
                   </div>
                 </div>
